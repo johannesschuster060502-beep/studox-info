@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import ThreeBackground from "./ThreeBackground";
 
 const CORE_URL  = "https://core.studox.eu";
 const FLOW_URL  = "https://flow.studox.eu";
@@ -814,8 +815,8 @@ export default function App() {
   return (
     <div style={{ minHeight:"100dvh",background:"#030310",color:"#fff",fontFamily:"'Inter Variable','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif",overflowX:"hidden" }}>
       <style>{STYLES}</style>
-      <Particles/>
-      <div style={{ position:"fixed",inset:0,pointerEvents:"none",zIndex:0,backgroundImage:"linear-gradient(rgba(139,92,246,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(139,92,246,0.03) 1px,transparent 1px)",backgroundSize:"60px 60px" }}/>
+      <ThreeBackground phase={5} />
+      <div style={{ position:"fixed",inset:0,pointerEvents:"none",zIndex:2,background:"radial-gradient(ellipse at 50% 40%,transparent 30%,rgba(3,3,16,0.5) 100%)" }}/>
 
       <div style={{ position:"relative",zIndex:1 }}>
         <Nav active={activeTab} setActive={setActiveTab}/>
